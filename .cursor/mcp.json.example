@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "asana": {
+      "command": "/ABSOLUTE/PATH/TO/asana-cli/asana",
+      "args": ["mcp"],
+      "env": {
+        "ASANA_ACCESS_TOKEN": "0/your_personal_access_token"
+      }
+    }
+  }
+}

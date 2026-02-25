@@ -1,0 +1,28 @@
+# Binary
+asana
+
+# Environment and secrets (do not commit; .env.example is kept as a template)
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Go
+*.exe
+*.test
+*.out
+go.work
+
+# Cursor (local MCP config may contain paths/tokens; .cursor/mcp.json.example is kept)
+.cursor/mcp.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
